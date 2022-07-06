@@ -1,9 +1,7 @@
-# Sourcing the data for the dashboard
-
-### [data-in](/data-in)
+# [data-in](/data-in)
 Contains the raw data used for the analysis. Note that due to the current COVID-19 pandemic, the UK Government is not publishing any data relating to school performance for 2020 and it is unlikely to do so for 2021. At the time of writing, this means that the most recent academic year for which performance data is available is 2018/19.
 
-#### [info](/data-in/info)
+## [info](/data-in/info)
 
 * Source: [Get Information About Schools](https://get-information-schools.service.gov.uk/)
 
@@ -15,7 +13,7 @@ The file above contains additional data relating to primary and secondary school
 
 Once the file was downloaded I performed one additional preparatory step. I ensured that every column had a heading by scrolling to the very right of the table and renaming the blank columns. These are columns containing additional linked establishments so I used a `Links 1`, `Links 2`, `Links 3` etc naming convention.
 
-#### [ks2](/data-in/ks2)
+## [ks2](/data-in/ks2)
 
 * Source: [School Performance Data Download Service](https://www.compare-school-performance.service.gov.uk/download-data)
 
@@ -29,7 +27,7 @@ Further details including an explanation of the terminology used in these data f
 
 Note that due to COVID-19, the UK Government [cancelled all statutory national curriculum assessments](https://www.gov.uk/government/publications/school-and-college-accountability-approach-2020-to-2022/school-and-college-accountability-2020-to-2021-academic-year) due to be held in summer 2020 and 2021 at both Key Stage 1 and Key Stage 2. Therefore, no data is available for the 2019/20 or 2020/21 academic years. For the 2021/22 academic year, the Government does intend to publish KS2 data. This data should be made available in autumn 2022.
 
-#### [offers-criteria](/data-in/offers-criteria)
+## [offers-criteria](/data-in/offers-criteria)
 
 * Source: [Surrey County Council](https://www.surreycc.gov.uk/schools-and-learning/schools/admissions/arrangements-and-outcomes/previous-years)
 
@@ -37,7 +35,7 @@ Contains the number of Year R places offered by criteria, school and academic ye
 
 The CSV files in this folder were manually transcribed from the source PDF files and may contain transcription errors.
 
-#### [offers-school](/data-in/offers-school)
+## [offers-school](/data-in/offers-school)
 
 * Source: [Surrey County Council](https://www.surreycc.gov.uk/schools-and-learning/schools/admissions/arrangements-and-outcomes/previous-years)
 
@@ -47,7 +45,7 @@ The CSV files in this folder were manually transcribed from the source PDF files
 
 Further details including an explanation of the terminology used in these data files can be found in the [ref](/ref) folder.
 
-#### [offers-la](/data-in/offers-la)
+## [offers-la](/data-in/offers-la)
 
 * Source: [Explore Education Statistics Service](   https://explore-education-statistics.service.gov.uk/find-statistics/secondary-and-primary-school-applications-and-offers#dataDownloads-1)
 
