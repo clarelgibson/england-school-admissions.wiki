@@ -6,7 +6,7 @@ Contains the raw source data used to build the dashboard. Full details of how th
 # [data-out](/data-out/)
 Contains the clean and modelled datasets produced by the [data-prep.Rmd]() notebook. These tables are used as source data for the Tableau dashboard.
 
-# [images](/images/)
+# [images](https://github.com/clarelgibson/england-school-admissions/tree/main/images)
 Contains images used in the dashboard or the supporting documentation. Images in this project have been sourced from [Flaticon](https://www.flaticon.com).
 
 # [ref](/ref/)
