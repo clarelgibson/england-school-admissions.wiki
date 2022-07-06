@@ -1,6 +1,6 @@
 This [repo](https://github.com/clarelgibson/england-school-admissions) contains data and supporting code used to build the [School Admissions Dashboard]() covering primary and secondary school admissions and performance in England since 2014.
 
-# [data-in](/data-in/)
+# [data-in]()
 Contains the raw source data used to build the dashboard. Full details of how the data was sourced (including parameters for download) can be found [here](https://github.com/clarelgibson/england-school-admissions/wiki/sourcing-the-data).
 
 # [data-out](/data-out/)
