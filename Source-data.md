@@ -11,21 +11,25 @@ This file contains data relating to the number of offers made to applicants for 
 To re-download from source follow these steps:
 
 1. Navigate to the source link above.
-2. Click on <img src="https://github.com/clarelgibson/england-school-admissions/blob/main/images/download-all-data.png"> button.
+2. Click on the <img src="https://github.com/clarelgibson/england-school-admissions/blob/main/images/download-all-data.png" height=20> button.
+3. This will download a zip directory containing several data files to your computer. The file used as the source data for this project is located in the `ancillary` directory, titled `AppsandOffers_2022_SchoolLevel.csv`.
 
 # Info
 
-* Source: [Get information about schools](https://get-information-schools.service.gov.uk/)
-* Data: [Download from Kaggle]()
+* Source: [Get information about schools](https://get-information-schools.service.gov.uk/Search?SelectedTab=Establishments)
+* Data: [Download from Google Drive](https://drive.google.com/file/d/1kUqKvphHnh4M-NfP4gXLAr9MxdxoWgMT/view?usp=sharing)
+* Guidance: [Source help page](https://get-information-schools.service.gov.uk/about)
 
 This file contains additional information fields relating to primary and secondary schools in all local authorities. It excludes nurseries, special schools, children's centers, pupil referral units and post-16 education.
 
 To re-download from the source follow these steps:
 
 1. Navigate to the source link above.
-2. Choose Find establishment: All establishments. Include both open and closed schools.
+2. Choose Find an establishment: All establishments. Uncheck the box to include both open and closed schools.
 3. On the search results page, filter the Phase of Education to the following: `All-through`, `Middle Deemed Primary`, `Middle Deemed Secondary`, `Primary` and `Secondary`.
 4. Click on "Download these search results" at the top right of the screen.
 5. On the next page, choose the full set of data, including links.
+6. On the next page, choose the option to download as CSV.
+7. Click on Select and continue. The data will be prepared. This can take a few minutes.
 
 
