@@ -32,4 +32,20 @@ To re-download from the source follow these steps:
 6. On the next page, choose the option to download as CSV.
 7. Click on Select and continue. The data will be prepared. This can take a few minutes.
 
+# Performance
+
+* Source: [Find and compare schools in England](https://www.compare-school-performance.service.gov.uk/download-data)
+* Data: [Download from Google Drive](https://drive.google.com/drive/folders/1SdpdfnD3unfmbrWCgIxdj1N1nC6z0WIE?usp=sharing)
+* Guidance: [Reference directory](https://drive.google.com/drive/folders/1vai66CUaYhPI0RXQI-BlC5kufZZyf3JU?usp=sharing)
+
+Contains [key stage 2](https://www.gov.uk/national-curriculum/key-stage-1-and-2) (KS2) performance data for primary schools and [key stage 4](https://www.gov.uk/national-curriculum/key-stage-3-and-4) (KS4) performance data for secondary schools in England for academic years from 2014 onwards. Note that due to the COVID-19 pandemic, the UK Government [cancelled all statutory national curriculum assessments](https://www.gov.uk/government/publications/school-and-college-accountability-approach-2020-to-2022/school-and-college-accountability-2020-to-2021-academic-year) due to be held in summer 2020 and 2021 at all Key Stages. Therefore, no data is available for the 2019/20 or 2020/21 academic years. For the 2021/22 academic year, the Government does intend to publish performance data. This data should be made available in autumn 2022.
+
+To re-download from the source, follow these steps:
+
+1. Navigate to the source link above.
+2. Choose an academic year and click Continue. (It is not possible to request a single download containing multiple academic years)
+3. On the next page, choose `All of England`.
+4. On the next page, choose `Final key stage 2` and `Final key stage 4`. Click Continue.
+5. Click on `Data in CSV format` to begin your download.
+
 
