@@ -25,7 +25,7 @@ This file contains additional information fields relating to primary and seconda
 To re-download from the source follow these steps:
 
 1. Navigate to the source link above.
-2. Choose Find an establishment: All establishments. Uncheck the box to include both open and closed schools.
+2. Choose Find an establishment: All establishments. Leave the box checked to include open schools only.
 3. On the search results page, filter the Phase of Education to the following: `All-through`, `Middle Deemed Primary`, `Middle Deemed Secondary`, `Primary` and `Secondary`.
 4. Click on "Download these search results" at the top right of the screen.
 5. On the next page, choose the full set of data, including links.
