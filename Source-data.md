@@ -3,10 +3,15 @@ The source data for this project is taken from the [UK Government's](https://www
 # Offers
 
 * Source: [Explore Education Statistics Service](https://explore-education-statistics.service.gov.uk/find-statistics/secondary-and-primary-school-applications-and-offers#dataDownloads-1)
-* Data: [Download from Google Drive](https://drive.google.com/file/d/1bG0a0WRg-LEnASl6M3J0qyHJA_cMY1CQ/view?usp=sharing)
+* Data: [Download from Google Drive](https://drive.google.com/drive/folders/1lFZhobbGoCKKEtaZ5CDiphTbOxcbvJzW?usp=sharing)
 * Guidance: [Reference directory](https://drive.google.com/drive/folders/1bbnbd9d4HDn3yXIIhaRSigZV46KpCyKy?usp=sharing)
 
-This file contains data relating to the number of offers made to applicants for secondary and primary school places since 2014, and the proportion which received preferred offers. Data is aggregated at the school level. Further details including an explanation of the terminology used in this dataset can be found in the [ref](https://drive.google.com/drive/folders/1bbnbd9d4HDn3yXIIhaRSigZV46KpCyKy?usp=sharing) directory.
+There are two files in this location:
+
+* [AppsandOffers_2022_SchoolLevel.csv](https://drive.google.com/file/d/1bG0a0WRg-LEnASl6M3J0qyHJA_cMY1CQ/view?usp=sharing): This file contains data relating to the number of offers made to applicants for secondary and primary school places since 2014, and the proportion which received preferred offers. Data is aggregated at the school level.
+* [appsandoffersdata_2022.csv](https://drive.google.com/file/d/12jONhUf3xSZdRbsUE_4tZRA014sIHO_D/view?usp=sharing): This file contains the same data as above, aggregated at the local authority level.
+
+Further details including an explanation of the terminology used in this dataset can be found in the [ref](https://drive.google.com/drive/folders/1bbnbd9d4HDn3yXIIhaRSigZV46KpCyKy?usp=sharing) directory.
 
 To re-download from source follow these steps:
 
